@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{
+        width: 300px;
+        height: 300px;
+        background-color: green;
+
+        animation: rotateBox 4s ease-in-out 2s infinite;
+    }
+
+    /* We have to make the frames : 0% to 100% */
+    @keyframes rotateBox {
+        0%{
+            /* This tranform property helps us to handle object in 3d */
+            transform: rotate(0deg);
+            border-radius: 0%;
+        }
+        25%{
+            transform: rotate(90deg);
+            border-radius: 10%;
+        }
+        50%{
+            transform: rotate(180deg);
+            border-radius: 20%;
+        }
+        75%{
+            transform: rotate(270deg);
+            border-radius: 30%;
+        }
+        100%{
+            transform: rotate(360deg);
+            border-radius: 40%;
+        }
+    }
+
+    .container{
+
+        display: flex;
+        justify-content: center;
+    }
+
+    .c-1{
+        width: 200px;
+        height: 300px;
+        background-color: green;
+    }
+    .c-2{
+        width: 200px;
+        height: 300px;
+        background-color: red;
+    }
+    .c-3{
+        width: 200px;
+        height: 300px;
+        background-color: yellow;
+    }
+    .c-4{
+        width: 200px;
+        height: 300px;
+        background-color: black;
+    }
+
+    /* @media (min-width:1920px) {
+        .container{
+            gap: 120px;
+        }
+    }
+
+    @media (min-width:1440px) and (max-width:1919px) {
+        .container{
+            gap: 80px;
+        }
+    }
+    @media (min-width:1023px) and (max-width:1439px) {
+        .container{
+            gap: 50px;
+        }
+    }
+
+    @media (min-width:768px) and (max-width:1022px) {
+        .container{
+            align-items: center;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .c-1,.c-2,.c-3,.c-4{
+            width: 90%;
+            height: 300px;
+        }
+    } */
+
+    .new{
+        width: 400px;
+        height: 400px;
+        background-color: blue;
+
+        transition: all 0.3s ease-in-out;
+    }
+
+    .new:hover{
+        background-color: yellow;
+        border: 20px solid red;
+    }
+
+    input::placeholder{
+        color: red;
+    }
+
+    /* p:first-child{
+        color: green;
+    }
+
+    p:last-child{
+        color: blue;
+    } */
+
+    /* p:nth-child(3){
+        background-color: blue;
+    } */
+
+    p:nth-child(even){
+        background-color: red;
+    }
+    p:nth-child(odd){
+        background-color: green;
+    }
+
+    .container1{
+        display: grid;
+        /* grid-template-columns: 200px 200px; */
+        grid-template-columns: repeat(5,200px);
+        grid-template-rows: 1fr 1fr;
+        gap: 40px;
+        align-items: center;
+        justify-content: center;
+    }
+</style>
+<body>
+    <!-- <div class="box">
+
+    </div> -->
+
+    <!-- <div class="container">
+        <div class="c-1"></div>
+        <div class="c-2"></div>
+        <div class="c-3"></div>
+        <div class="c-4"></div>
+    </div> -->
+
+    <div class="new">
+
+    </div>
+    <br>
+    <br>
+    <br>
+    <input type="text" placeholder="Enter name">
+
+
+    <div>
+        <p>Hello</p>
+        <p>How are you?</p>
+        <p>I am Fine</p>
+        <p>How about You?</p>
+        <p>I am also fine , just doing daily stuff</p>
+        <p>Need to work more.</p>
+    </div>
+
+
+    <div class="container1">
+        <div class="c-1"></div>
+        <div class="c-2"></div>
+        <div class="c-3"></div>
+        <div class="c-4"></div>
+        <div class="c-1"></div>
+        <div class="c-2"></div>
+        <div class="c-3"></div>
+        <div class="c-4"></div>
+    </div>
+</body>
+</html>

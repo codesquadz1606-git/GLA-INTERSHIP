@@ -1,0 +1,32 @@
+HTML : Hypertext Markup Language
+
+What is the structure?
+
+What is meta tag?
+--> UTF-8 it is used to encode the elements to the webpage.
+--> For SEO(Search Engine Optimisation)
+--> FOr Responsive website
+
+Heading tags
+--> h1 to h6
+h1 is greatest & h6 is smallest
+
+Lists are of two types 
+i. Ordered List is denoted by ol
+    types : i,I,1,A,a
+ii. Unordered List is denoted by ul
+    types : square , circle , disc
+
+
+List Item is denoted by li tag.
+
+Nested List 
+    li inside another list
+
+HTML Entities
+< : &lt;
+> : &gt;
+& 
+copyright
+Registered
+

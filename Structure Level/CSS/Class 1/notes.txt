@@ -1,0 +1,54 @@
+What is CSS?
+Css stands for Cascading Style Sheet, which helps us to design the structure of our webpage.
+
+Css types:
+i. Inline : Within the HTML tag.
+ii. Internal : Here we will write css in our HTML itself.
+iii. External : Here we create an external file to write the styling.
+
+selector_name{
+    property_name : prperty_value,
+    property_name : prperty_value,
+    property_name : prperty_value,
+    property_name : prperty_value,
+}
+
+What are the css selectors?
+Selectors are of 4 types:
+i. Universal : It means apply on the whole body, it is denoted by *.
+
+ii. id : It is used for unique styling , not allowed to re-use any id.It is denoted by #.
+
+iii. class : It is used for common styling , we can re-use any class as much as we want. Class is denoted by .
+
+iv. tagname : It will apply css to all the similar tag used in a page.
+
+What is border?
+
+What is Box Model?
+padding : Space b/w border & content , Padding arises fron inside the border.
+margin : margin arises from outside the border.
+
+What is backgrounds?
+background-color
+background-image
+
+What is displays?
+Displays are of five types:
+i. Inline : Converts block tag into the inline
+ii. Block
+iii. Inline-Block
+iv. flex : It work on one - dimensional , either row or column.
+    gap,
+    justify-content
+    flex-direction
+    flex-wrap
+v. grid : It works on two-dimensional , row & column both.
+
+
+What are inline tags?
+These tag only take space according to their content.
+Example : span , a , media tags ,....
+
+What are block tags?
+They take space of a row content doesn't matter here.

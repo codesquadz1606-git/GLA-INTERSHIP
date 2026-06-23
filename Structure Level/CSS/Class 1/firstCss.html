@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- External Css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    /* Internal CSS */
+    *{
+        background-color: black;
+        color: white;
+    }
+
+    #unique{
+        color: green;
+    }
+
+    .classEl{
+        color: yellow;
+    }
+
+    /* div{
+        background-color: blue;
+    } */
+
+    .box{
+        width: 90%;
+        height:900px;
+
+        /* border-width: 20px;
+        border-color: white;
+        border-style: solid;  : dashed , dotted*/
+
+        /* Shorthand */
+        border: 20px solid white;
+
+        /* Border - curvness */
+        /* border-radius: 50%; */
+
+        color: white;
+
+        /* padding-left/right/top/bottom */
+        /* margin-left/right/top/bottom */
+        /* padding: 50px;
+        margin: 100px; */
+
+
+        /* background-color: red; */
+        background-image: url(./html.png);
+
+        background-repeat: no-repeat;
+        /* background-repeat: repeat-x; */
+        /* background-repeat: repeat-y; */
+
+        background-position: center;
+        background-size: cover;
+    }
+
+    .con{
+        display: flex;
+        gap: 30px;
+
+        /* justify-content: center; */
+        /* justify-content: space-between; */
+        /* justify-content: space-around; */
+        /* justify-content: space-evenly; */
+
+        /* flex-direction: column; */
+        /* flex-direction: column-reverse; */
+        /* flex-direction: row-reverse; */
+        
+        /* align-items: center; */
+
+        /* Used for responsive designs. */
+        flex-wrap: wrap;
+    }
+</style>
+<body>
+    <!-- 
+        Whenever we work on inline css we use style attribute.
+    -->
+    <!-- Inline CSS -->
+    <!-- <h1 style="color: red;">Hello</h1>
+
+    <div id="unique">
+        Hello
+    </div>
+
+    <div class="classEl">How are you?</div>
+
+    <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis veniam sunt dolores adipisci minus ad laudantium ullam perferendis obcaecati ex nihil labore facilis sed, in commodi alias veritatis delectus impedit ab ratione eaque dolorum? Veniam aut a iure accusamus illo accusantium, doloribus possimus, eos, amet corporis doloremque. Nulla inventore reiciendis temporibus quidem eum praesentium? Veritatis possimus iure provident saepe voluptatibus voluptas distinctio itaque quam rerum? Accusantium dolore laborum, harum omnis voluptate deserunt! Sit officia aliquid corporis, ipsam blanditiis illo quisquam sed eveniet error veritatis impedit neque pariatur tempore odit, placeat deserunt aliquam nulla voluptatibus numquam facere facilis cum tenetur? Reiciendis, voluptate error libero ad quam explicabo labore assumenda, voluptas, accusamus blanditiis debitis tenetur quibusdam harum pariatur. Quia incidunt qui eaque ducimus? Optio, magnam. Quas dolore architecto sunt minus dolorum numquam, sequi culpa dolor at eius quaerat accusantium magnam ex eos unde provident excepturi officia facere reprehenderit aperiam debitis optio, ut libero aliquam. Enim animi nisi aperiam iusto numquam omnis molestiae quibusdam, voluptas voluptate ipsa eveniet nihil aspernatur soluta aliquam assumenda qui sapiente, ad culpa veniam perferendis repudiandae? Similique doloremque unde ut quasi dolores voluptatem ipsum sequi, nihil rerum blanditiis dicta saepe fuga consequuntur nisi error ducimus minima velit? Velit ipsa totam unde impedit iusto, at amet et quidem earum quis dignissimos veritatis magnam, eveniet aliquid minus neque! Magnam officiis iusto velit voluptatum natus labore soluta doloribus nulla obcaecati, excepturi illo veniam aliquid quaerat eos officia ipsa minima sint animi id! Nihil officia totam autem illo voluptatem, soluta dolor dicta fuga impedit ratione quo provident, et earum veritatis nam ducimus rerum repellendus eius quod! Rerum dolorem, ullam, dolorum expedita praesentium iure dolores sit veritatis laudantium quasi quam, maxime fugit quo blanditiis molestiae placeat autem ex tempora similique? Delectus accusantium esse optio! Sunt a architecto hic ad nulla soluta quisquam et. Consequuntur?
+    </div> -->
+
+    <!-- <hr> -->
+
+    <!-- Background-color , border -->
+    <!-- <div class="box"> -->
+        <!-- Hello My name is Ayush -->
+    <!-- </div> -->
+
+    <!-- Using display : inline , it only takes the space that is required. -->
+    <div style="color: white; background-color: red; display: inline;">
+        This is Block Tag
+    </div>
+
+    <!-- Using display : block , it only takes the row space . -->
+    <span style="color: white; background-color: blue; display: block;">
+        How are you?
+    </span>
+
+    <!-- Using display : inline-block , at the very first line it is inline tag, but as soon as content goes to line 2 it became block tag -->
+    <p style="display: inline-block; background-color: green;">
+        My name is Ayush
+        My name is Ayush
+        My name is Ayush
+        My name is Ayush
+        My name is Ayush
+        My name is Ayush
+        My name is Ayush
+        My name is Ayush
+        My name is Ayush
+        My name is Ayush
+        My name is Ayush
+    </p>
+
+    <div class="con">
+        <h1>Hello</h1>
+        <h1>Hii</h1>
+        <h1>How are you?</h1>
+    </div>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- What is table tag?
+        Table tag is a combination of rows & columns
+        Row : tr tag
+        Column : td/th tag. 
+
+        cellspacing : space b/w multiple borders
+        cellpadding : space b/w cell & content
+    -->
+    <h1>Table Tag</h1>
+    <table border="1" cellspacing="0" cellpadding="30">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+        </tr>
+        <tr>
+            <td>Shubham</td>
+            <td>25</td>
+            <td>Noida</td>
+        </tr>
+        <tr>
+            <td>Ajay</td>
+            <td>30</td>
+            <td>New Delhi</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Row & Column Merge -->
+    <!-- 
+        rowspan : vertical-merge
+        colspan : horizontal-merge
+    -->
+
+    <table border="1">
+        <tr>
+            <td>Column 1</td>
+            <td>Column 2</td>
+            <td>Column 3</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Row 1 Cell 1</td>
+            <td>Row 1 Cell 2</td>
+            <td>Row 1 Cell 3</td>
+        </tr>
+        <tr>
+            <td>Row 2 Cell 2</td>
+            <td>Row 2 Cell 3</td>
+        </tr>
+        <tr>
+            <td colspan="3">Row 3 Cell 1</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h1>Form Tag</h1>
+    <!-- 
+        Login form,
+        Sign Up Form
+    -->
+
+    <!-- 
+        label,
+        input,
+        select -- option
+        textarea
+        fieldset
+        legend
+    -->
+    <form>
+        <label for="">First Name : </label>
+        <input type="text">
+        <br>
+        <label for="">Last Name : </label>
+        <input type="text">
+        <br>
+        <label for="">Phone No : </label>
+        <input type="number">
+        <br>
+        <label for="">Password : </label>
+        <input type="password">
+        <br>
+        <label for="">Gender : </label>
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">Female
+        <br>
+        <label for="">Hobbies : </label>
+        <input type="checkbox">Reading
+        <input type="checkbox">Writing
+        <input type="checkbox">Cycling
+        <br>
+        <label for="">Select Education :</label>
+        <select name="" id="">
+            <option value="">--Select any one--</option>
+            <option value="">10th Pass</option>
+            <option value="">12th Pass</option>
+            <option value="">Graduate</option>
+            <option value="">Post Graduate</option>
+        </select>
+        <br>
+        <label for="">Feedback :</label>
+        <textarea name="" id=""></textarea>
+        <br>
+        <label for="">Upload Docs :</label>
+        <input type="file">
+        <br>
+        <label for="">Date of Birth :</label>
+        <input type="datetime-local">
+
+        <br>
+        <input type="submit">
+        <input type="reset">
+    </form>
+
+    <hr>
+    <!-- 
+        marquee tag means moving object.
+    -->
+
+    <marquee behavior="alternate" scrollamount="60" direction="right" onmouseenter="this.stop()" onmouseleave="this.start()">
+        <h1>Hello Everyone</h1>
+    </marquee>
+
+    <hr>
+
+    <!-- 
+        Linking : we will link any url or any internal
+    -->
+    <!-- 
+        href : It is a hyperlink reference, where we pass an url. 
+    -->
+
+    <a href="https://www.facebook.com">This is link for Facebook</a>
+
+    <!-- 
+        That , I have to open this on a new webpage , target : _blank
+    -->
+
+    <a href="https://www.instagram.com" target="_blank">This is link to instagram</a>
+
+    <hr>
+
+    <h1>Media Tag : img , audio , video</h1>
+    <img width="300px" src="assets/image.jpeg" alt="Something Went Wrong">
+    <audio src="assets/audio.mp3" controls></audio>
+    <video controls width="500px" src="assets/video.mp4"></video>
+</body>
+</html>

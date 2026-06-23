@@ -1,0 +1,22 @@
+CSS :
+Animation
+    Where it runs att the page refresh.
+Media Query (Responsive)
+    >1920 px : Largest Screen
+    1440px to 1919px : Large Screen
+    1023px to 1439px : 13 inch laptop
+    768px to 1023px : tablet (ipads)
+    478px to 767px : Mobile Phones
+
+Pseudo Classes
+    It means defining the special state of an HTML element
+    : hover : transition(at_what timing timing_function)
+
+    ::placeholder
+
+    :first-child
+    :last-child
+
+    :nth-child()
+    
+Grid : It works on 2-d (rows & columns)
